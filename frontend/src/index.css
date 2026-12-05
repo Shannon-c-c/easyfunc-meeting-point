@@ -1,0 +1,55 @@
+:root {
+  --bg: #f3efe6;
+  --shell: #f7f4ee;
+  --card: #ffffff;
+  --ink: #1c1c1c;
+  --ink-soft: #6f6f6f;
+  --ink-muted: #8a8a8a;
+  --label: #2f7a4c;
+  --accent: #e07a45;
+  --accent-deep: #c96533;
+  --accent-glow: rgba(224, 122, 69, 0.35);
+  --pill-bg: #f1f1f1;
+  --pill-active-bg: #ffe8db;
+  --pill-active-text: #c96533;
+  --line: rgba(28, 28, 28, 0.06);
+  --danger: #b42318;
+  --danger-soft: rgba(180, 35, 24, 0.1);
+  --shadow-card: 0 10px 30px rgba(40, 30, 20, 0.06);
+  --radius-shell: 28px;
+  --radius-card: 24px;
+  --font: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--font);
+  background:
+    radial-gradient(900px 520px at 8% 0%, rgba(232, 176, 120, 0.28), transparent 55%),
+    radial-gradient(700px 480px at 92% 8%, rgba(140, 180, 140, 0.18), transparent 50%),
+    radial-gradient(640px 420px at 18% 100%, rgba(150, 175, 140, 0.16), transparent 55%),
+    var(--bg);
+  background-attachment: fixed;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
